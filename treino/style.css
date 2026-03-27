@@ -1,0 +1,21 @@
+
+body {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgb(86, 104, 98);
+}
+
+h1 {
+    color: aliceblue;
+    background-color: brown;
+    box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.5);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+p{
+    color: aquamarine;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 20px;
+    padding: 0.3%;
+}
